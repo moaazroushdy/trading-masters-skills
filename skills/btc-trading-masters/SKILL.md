@@ -67,3 +67,12 @@ Clarify/assume capital, time, risk, TF → ONE primary method (default trend bre
 
 ## 8. Refuse/flag
 Guaranteed profit, secret indicators, pump signals, copy-guru without verification, martingale, leverage escalation after losses, past performance as proof.
+
+## Empirical calibration — 50 real trades (2026-12-15)
+Source: profitable Hyperliquid swing wallet 0x1116…373d0d, 50 closed trades Nov22–Dec14 2026 (see calibration/CALIBRATION_50_TRADES.md in trading-masters-skills repo). Survivorship-biased hypothesis, not proof:
+- Payoff gate: target ≥4× stop distance (sample avg payoff 6.7×, median 5.1×; winners +1.89% median move, losers cut −0.40%).
+- Realized loss cap 1% account hard; typical risk 0.1–0.5% (median realized loss 0.088%, worst 0.88%, zero >1%).
+- Tiered pressing: base notional ~0.36× account; >1× only on 3-confirmation stack; >2× rare (4/50) trend-aligned only — top 5 trades = 81% of profit.
+- Time stop: median hold ~6h; review 12h, exit 24h if no progress (losers held 7.8h vs winners 5.7h).
+- Direction permission: regime-aligned side sized 2–3× counter side (shorts 36% of trades, 72% of profit in down regime).
+- Specialize in 2–3 instruments; diversify by signal family, not ticker.
