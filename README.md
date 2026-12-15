@@ -1,0 +1,22 @@
+# Trading Masters Skills 🏆
+
+Trading skills distilled from **50 of history's greatest traders and firms** — Buffett, Soros, Druckenmiller, Simons/Renaissance, Citadel, Bridgewater, the Turtles, Livermore, Raschke, Burry, Taleb and more — merged with the **Jayce SMC** method and a quant audit discipline.
+
+> Honesty rule: every record is labeled Verified / Reported / Hypothesis with sources. Famous trades are documented with mechanics, including the blowups. No skill here guarantees profit. Edges are hypotheses until ≥200 out-of-sample trades prove them.
+
+## Contents
+- `traders/` — 50 masters in 5 batches: value, macro, quant firms, trend, swing/tail. Each: sourced record, famous real trades, principles, risk rules, failures, crypto transfer, one testable rule.
+- `skills/btc-trading-masters/` — BTC trading playbook from the masters (risk 0.5–1%, hard stops, regime-first).
+- `skills/jayce-smc/` — Jayce market-structure method + references, with masters overlay.
+- `skills/quant-strategy-audit/` — zero-lookahead audit, backtest realism, OOS gates.
+- `skills/masters-evaluation/` — 10-gate rubric to evaluate any system before scaling capital.
+- `evaluation/MAFIN_EVALUATION.md` — worked example: MaFin scored 4.2/10 with fix list.
+
+## The 7 rules all 50 agree on
+1. Survival first — ruin is a sizing event, not a prediction event (Livermore, LTCM, Dennis).
+2. Cash / STAND ASIDE is a position (Buffett, Marks).
+3. Press only asymmetric, stacked odds (Soros, Druckenmiller, Burry).
+4. Small measured edge × many trades × low costs (Simons, Thorp).
+5. Cut losers mechanically; let trend winners run (Turtles, Seykota, Raschke).
+6. Diversify by correlation bucket, stop each pod independently (Dalio, Englander).
+7. Validate out-of-sample or admit you don't know (Renaissance, Asness).
