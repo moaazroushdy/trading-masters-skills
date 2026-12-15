@@ -19,3 +19,6 @@ Score each 0–10 with evidence. Any gate <4 = do not scale capital. Claims labe
 10. **Psychology & process (Seykota/Raschke):** journal every signal incl. no-fills, pre-committed rules, no override without written reason.
 
 Verdict bands: ≥8 scale gradually · 6–8 paper/micro · 4–6 fix gates first · <4 research only.
+
+## Empirical addendum (50-trade calibration, 2026-12-15)
+Add to gates 2–4: payoff ≥4× (avg win/avg loss), zero realized losses >1% account, top-5 profit concentration tracked, median hold vs loser-hold leak, regime-side sizing ratio. See calibration/CALIBRATION_50_TRADES.md.
